@@ -1,0 +1,4 @@
+Images illustratives generees par IA pour le menu du Restaurant Sobleno.
+Elles ne sont pas des photos des plats reels du restaurant.
+Faire valider chaque visuel par le restaurateur avant publication.
+Certaines images sont des variantes visuelles proches; verifier le nom du fichier avant usage.
